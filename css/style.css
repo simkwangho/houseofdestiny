@@ -625,7 +625,7 @@ table.info-table th { background: var(--color-bg-alt); color: var(--color-primar
 .hero-photo-frame {
   position: relative;
   width: 100%;
-  height: clamp(320px, 48vw, 560px);
+  aspect-ratio: 16 / 9;
   overflow: hidden;
   background-image: url("../assets/img/hero-saju.png");
   background-size: cover;
