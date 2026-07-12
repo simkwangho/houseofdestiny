@@ -615,27 +615,39 @@ table.info-table th { background: var(--color-bg-alt); color: var(--color-primar
 .hero-v2 {
   position: relative;
   overflow: hidden;
-  padding: 88px 24px 64px;
+  padding-bottom: 64px;
   text-align: center;
   background:
     radial-gradient(ellipse 70% 55% at 50% 18%, rgba(212, 175, 106, 0.14), transparent 60%),
     radial-gradient(ellipse 90% 70% at 50% 100%, #12233d, var(--color-bg) 70%);
 }
-.hero-atmosphere {
+
+.hero-photo-frame {
+  position: relative;
+  width: 100%;
+  height: clamp(320px, 48vw, 560px);
+  overflow: hidden;
+}
+.hero-photo-img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 22%;
+}
+.hero-photo-fade {
   position: absolute;
   inset: 0;
-  z-index: 0;
   pointer-events: none;
-  background-image:
-    linear-gradient(180deg, rgba(10, 16, 28, 0.5) 0%, rgba(10, 16, 28, 0.72) 45%, var(--color-bg) 96%),
-    linear-gradient(90deg, rgba(10, 16, 28, 0.55) 0%, rgba(10, 16, 28, 0.05) 30%, rgba(10, 16, 28, 0.05) 70%, rgba(10, 16, 28, 0.55) 100%),
-    url("../assets/img/hero-saju.png");
-  background-size: cover;
-  background-position: center 22%;
-  background-repeat: no-repeat;
-  filter: saturate(0.82) brightness(0.9);
+  background: linear-gradient(180deg, rgba(10, 16, 28, 0) 55%, var(--color-bg) 100%);
 }
-.hero-content { position: relative; z-index: 2; }
+
+.hero-content {
+  position: relative;
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 44px 24px 0;
+}
 .hero-v2 h1 {
   font-family: var(--font-display-kr);
   font-weight: 700;
