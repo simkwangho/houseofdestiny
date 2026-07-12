@@ -627,6 +627,9 @@ table.info-table th { background: var(--color-bg-alt); color: var(--color-primar
   width: 100%;
   height: clamp(320px, 48vw, 560px);
   overflow: hidden;
+  background-image: url("../assets/img/hero-saju.png");
+  background-size: cover;
+  background-position: center 22%;
 }
 .hero-photo-img {
   display: block;
@@ -634,6 +637,9 @@ table.info-table th { background: var(--color-bg-alt); color: var(--color-primar
   height: 100%;
   object-fit: cover;
   object-position: center 22%;
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero-photo-img { display: none; }
 }
 .hero-photo-fade {
   position: absolute;
