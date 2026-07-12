@@ -716,7 +716,7 @@ table.info-table th { background: var(--color-bg-alt); color: var(--color-primar
   width: 7px;
   height: 7px;
   border-radius: 50%;
-  background: var(--color-coral);
+  background: var(--color-primary-light);
   flex-shrink: 0;
   animation: ai-pulse 1.4s ease-in-out infinite;
 }
@@ -741,9 +741,10 @@ table.info-table th { background: var(--color-bg-alt); color: var(--color-primar
   width: 68px;
   height: 68px;
   border-radius: 50%;
-  background: rgba(18, 35, 61, 0.75);
-  border: 1px solid var(--color-border);
+  background: rgba(18, 35, 61, 0.6);
+  border: 1px solid rgba(36, 69, 107, 0.65);
   backdrop-filter: blur(6px);
+  opacity: 0.88;
   animation: orbit-float 7s ease-in-out infinite;
 }
 .orbit-badge .hanja { font-family: var(--font-display-kr); font-size: 1.3rem; color: var(--color-primary-light); line-height: 1; }
@@ -942,6 +943,7 @@ table.info-table th { background: var(--color-bg-alt); color: var(--color-primar
   grid-template-columns: repeat(4, 1fr);
   gap: 20px;
 }
+.process-steps.cols-3 { grid-template-columns: repeat(3, 1fr); max-width: 860px; margin: 0 auto; }
 .process-step { text-align: center; }
 .process-step .step-num {
   font-family: var(--font-display-en);
@@ -1059,13 +1061,13 @@ table.info-table th { background: var(--color-bg-alt); color: var(--color-primar
 
 @media (max-width: 900px) {
   .service-grid-v2 { grid-template-columns: 1fr; }
-  .process-steps { grid-template-columns: repeat(2, 1fr); }
+  .process-steps, .process-steps.cols-3 { grid-template-columns: repeat(2, 1fr); }
   .service-detail { grid-template-columns: 1fr; }
   .service-detail.reverse { direction: ltr; }
   .service-detail .visual { order: -1; }
 }
 @media (max-width: 560px) {
-  .process-steps { grid-template-columns: 1fr; }
+  .process-steps, .process-steps.cols-3 { grid-template-columns: 1fr; }
   .hero-cta-row { flex-direction: column; align-items: stretch; }
 }
 
