@@ -639,6 +639,11 @@ table.info-table th { background: var(--color-bg-alt); color: var(--color-primar
   object-position: center 40%;
   filter: grayscale(1) brightness(0.72) contrast(1.08);
 }
+.hero-media-color {
+  filter: none;
+  -webkit-mask-image: radial-gradient(circle clamp(70px, 9vw, 140px) at 50% 58%, black 55%, transparent 100%);
+  mask-image: radial-gradient(circle clamp(70px, 9vw, 140px) at 50% 58%, black 55%, transparent 100%);
+}
 @media (prefers-reduced-motion: reduce) {
   .hero-media { display: none; }
 }
