@@ -1,18 +1,18 @@
 /* 운명의 집 - 공통 스타일시트
-   브랜드 리뉴얼: "고요한 파동" 컨셉 - 깊은 밤바다를 배경으로 조용히 안을 들여다보는 순간의 느낌.
-   Julien Calot의 회화 작품에서 색감·질감·명상적인 분위기만 참고하고, 실제 비주얼은 오리지널로 제작. */
+   브랜드 리뉴얼: 무채색(그레이스케일) 팔레트 - 그레인 텍스처와 소프트 글로우로
+   미니멀하고 절제된 분위기를 표현. */
 :root {
-  /* 색상 - 딥오션 팔레트 */
-  --color-primary: #d4af6a;       /* 촛불 골드 */
-  --color-primary-light: #e8c98a;
-  --color-bg: #0a1628;            /* 깊은 밤바다 네이비 */
-  --color-bg-alt: #12233d;
-  --color-card: #16304f;
-  --color-text: #f3ead9;          /* 따뜻한 파피루스 화이트 */
-  --color-text-light: #a8bdd1;    /* 블루그레이 */
-  --color-border: #24456b;
-  --color-coral: #ff6f61;         /* 산호 코랄 - 문의 유도용 강조색 */
-  --color-coral-dark: #e0554a;
+  /* 색상 - 무채색 팔레트 */
+  --color-primary: #d9d9d9;
+  --color-primary-light: #f2f2f2;
+  --color-bg: #08080a;
+  --color-bg-alt: #131316;
+  --color-card: #1c1c1f;
+  --color-text: #f2f2f2;
+  --color-text-light: #a3a3a8;
+  --color-border: #2a2a2e;
+  --color-coral: #e8e8e8;         /* 강조용 (기존 코랄 자리, 무채색으로 대체) */
+  --color-coral-dark: #c7c7c7;
   --max-width: 980px;
   --max-width-wide: 1180px;
   --radius: 14px;
@@ -69,7 +69,7 @@ img { max-width: 100%; }
   padding-left: 22px;
   padding-right: 12px;
   gap: 10px;
-  background: rgba(18, 35, 61, 0.72);
+  background: rgba(255, 255, 255, 0.05);
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
   border: 1px solid var(--color-border);
@@ -78,22 +78,12 @@ img { max-width: 100%; }
 }
 .main-nav ul li:last-child a {
   background: var(--color-primary);
-  color: #1a0a08;
+  color: #141414;
   padding: 8px 18px;
   border-radius: 999px;
   font-weight: 800;
 }
-.main-nav ul li:last-child a:hover { background: var(--color-primary-light); color: #1a0a08; }
-
-.mono-header .site-header .wrap {
-  background: rgba(255, 255, 255, 0.05);
-  border-color: rgba(255, 255, 255, 0.14);
-}
-.mono-header .logo { color: #f5f5f5; }
-.mono-header .main-nav a { color: #d8d8d8; }
-.mono-header .main-nav a:hover { color: #ffffff; }
-.mono-header .main-nav ul li:last-child a { background: #f2f2f2; color: #111; }
-.mono-header .main-nav ul li:last-child a:hover { background: #ffffff; color: #111; }
+.main-nav ul li:last-child a:hover { background: var(--color-primary-light); color: #141414; }
 
 @media (max-width: 640px) {
   .site-header { padding: 10px 10px 0; }
@@ -132,7 +122,7 @@ img { max-width: 100%; }
 .hero h1 {
   font-size: clamp(1.6rem, 4vw, 2.5rem);
   margin-bottom: 10px;
-  background: linear-gradient(90deg, var(--color-primary-light), #f0d9a8);
+  background: linear-gradient(90deg, var(--color-primary-light), #f5f5f5);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
@@ -233,7 +223,7 @@ img { max-width: 100%; }
   transition: transform 0.1s ease, background 0.15s ease;
   width: 100%;
 }
-.btn-primary:hover { background: #a1762f; }
+.btn-primary:hover { background: #bfbfbf; }
 .btn-primary:active { transform: scale(0.98); }
 
 .btn-secondary {
@@ -300,7 +290,7 @@ img { max-width: 100%; }
   font-size: 0.7rem;
   font-weight: 800;
   letter-spacing: 0.03em;
-  color: #1a0a08;
+  color: #141414;
   background: linear-gradient(90deg, var(--color-primary-light), var(--color-primary));
   padding: 2px 9px;
   border-radius: 999px;
@@ -366,7 +356,8 @@ img { max-width: 100%; }
   border-radius: 10px;
   padding: 16px;
 }
-.person-form-box h3 { margin: 0 0 12px; font-size: 1rem; color: var(--color-primary-light); }
+.person-form-box h3 { margin: 0 0 12px; font-size: 1rem; color: var(--color-primary-light); display: flex; align-items: center; gap: 6px; }
+.person-form-icon { width: 18px; height: 18px; flex-shrink: 0; }
 
 .gunghap-score-card {
   text-align: center;
@@ -564,8 +555,8 @@ article.post .lead {
 
 /* footer */
 .site-footer {
-  background: #090b16;
-  color: #9089a8;
+  background: #0a0a0c;
+  color: #9a9aa0;
   margin-top: 60px;
   padding: 34px 0 26px;
   font-size: 0.9rem;
@@ -579,7 +570,7 @@ article.post .lead {
 }
 .site-footer a { color: var(--color-primary-light); }
 .footer-links { display: flex; gap: 16px; flex-wrap: wrap; }
-.copyright { color: #6b6485; width: 100%; margin-top: 18px; font-size: 0.82rem; }
+.copyright { color: #6f6f75; width: 100%; margin-top: 18px; font-size: 0.82rem; }
 
 .simple-page {
   padding: 36px 0 60px;
@@ -630,8 +621,8 @@ table.info-table th { background: var(--color-bg-alt); color: var(--color-primar
   padding: 88px 24px 64px;
   text-align: center;
   background:
-    radial-gradient(ellipse 70% 55% at 50% 18%, rgba(212, 175, 106, 0.14), transparent 60%),
-    radial-gradient(ellipse 90% 70% at 50% 100%, #12233d, var(--color-bg) 70%);
+    radial-gradient(ellipse 70% 55% at 50% 18%, rgba(255, 255, 255, 0.14), transparent 60%),
+    radial-gradient(ellipse 90% 70% at 50% 100%, #131316, var(--color-bg) 70%);
 }
 
 /* ---- 무채색 그레인 히어로 (DeFi 레퍼런스 참조) ---- */
@@ -740,7 +731,7 @@ table.info-table th { background: var(--color-bg-alt); color: var(--color-primar
 }
 .btn-coral {
   background: var(--color-coral);
-  color: #1a0a08;
+  color: #141414;
   border: none;
   padding: 15px 34px;
   font-size: 1.02rem;
@@ -956,7 +947,7 @@ table.info-table th { background: var(--color-bg-alt); color: var(--color-primar
   width: 48px;
   height: 48px;
   border-radius: 50%;
-  background: rgba(212, 175, 106, 0.12);
+  background: rgba(255, 255, 255, 0.12);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -991,7 +982,7 @@ table.info-table th { background: var(--color-bg-alt); color: var(--color-primar
 
 /* ---- 최종 CTA 배너 ---- */
 .cta-band-v2 {
-  background: linear-gradient(135deg, #16304f, #0a1628 70%);
+  background: linear-gradient(135deg, #1c1c1f, #08080a 70%);
   border-top: 1px solid var(--color-border);
   padding: 72px 24px;
   text-align: center;
@@ -1123,8 +1114,8 @@ table.info-table th { background: var(--color-bg-alt); color: var(--color-primar
   font-size: 0.92rem;
   display: none;
 }
-.form-status.success { display: block; background: rgba(212, 175, 106, 0.14); border: 1px solid var(--color-primary-light); color: var(--color-primary-light); }
-.form-status.error { display: block; background: rgba(255, 111, 97, 0.14); border: 1px solid var(--color-coral); color: var(--color-coral); }
+.form-status.success { display: block; background: rgba(255, 255, 255, 0.14); border: 1px solid var(--color-primary-light); color: var(--color-primary-light); }
+.form-status.error { display: block; background: rgba(255, 255, 255, 0.08); border: 1px solid var(--color-coral); color: var(--color-coral); }
 
 @media (max-width: 900px) {
   .service-grid-v2 { grid-template-columns: 1fr; }
@@ -1171,7 +1162,7 @@ table.info-table th { background: var(--color-bg-alt); color: var(--color-primar
 }
 .spread-option.active {
   border-color: var(--color-primary-light);
-  background: rgba(212, 175, 106, 0.14);
+  background: rgba(255, 255, 255, 0.14);
   color: var(--color-primary-light);
 }
 
@@ -1244,7 +1235,7 @@ table.info-table th { background: var(--color-bg-alt); color: var(--color-primar
 }
 .tarot-card-back {
   background:
-    radial-gradient(circle at center, rgba(212, 175, 106, 0.18), transparent 70%),
+    radial-gradient(circle at center, rgba(255, 255, 255, 0.18), transparent 70%),
     linear-gradient(135deg, var(--color-bg-alt), var(--color-card));
 }
 .tarot-card-back svg { width: 70%; height: 70%; opacity: 0.8; }
