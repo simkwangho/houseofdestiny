@@ -1,4 +1,4 @@
-/* 내사주풀이 - 공통 스타일시트
+/* 운명의 집 - 공통 스타일시트
    브랜드 리뉴얼: "고요한 파동" 컨셉 - 깊은 밤바다를 배경으로 조용히 안을 들여다보는 순간의 느낌.
    Julien Calot의 회화 작품에서 색감·질감·명상적인 분위기만 참고하고, 실제 비주얼은 오리지널로 제작. */
 :root {
@@ -97,7 +97,6 @@ img { max-width: 100%; }
   gap: 6px;
 }
 .logo:hover { text-decoration: none; }
-.logo .emoji { font-size: 1.4rem; }
 
 .main-nav ul {
   list-style: none;
