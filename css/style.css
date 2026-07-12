@@ -615,48 +615,49 @@ table.info-table th { background: var(--color-bg-alt); color: var(--color-primar
 .hero-v2 {
   position: relative;
   overflow: hidden;
-  padding-bottom: 64px;
+  padding: 88px 24px 64px;
   text-align: center;
   background:
     radial-gradient(ellipse 70% 55% at 50% 18%, rgba(212, 175, 106, 0.14), transparent 60%),
     radial-gradient(ellipse 90% 70% at 50% 100%, #12233d, var(--color-bg) 70%);
 }
 
-.hero-photo-frame {
-  position: relative;
-  width: 100%;
-  aspect-ratio: 16 / 9;
-  overflow: hidden;
-  background: linear-gradient(160deg, var(--color-bg-alt), var(--color-bg));
-}
-.hero-photo-img {
-  display: block;
-  width: 100%;
-  height: 100%;
-  object-fit: contain;
-  background: #000;
-}
-@media (prefers-reduced-motion: reduce) {
-  .hero-photo-img { display: none; }
-  .hero-photo-frame {
-    background-image: url("../assets/img/hero-saju.png");
-    background-size: contain;
-    background-position: center;
-    background-repeat: no-repeat;
-  }
-}
-.hero-photo-fade {
+.hero-media {
   position: absolute;
   inset: 0;
+  z-index: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 38%;
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero-media { display: none; }
+  .hero-v2 {
+    background:
+      radial-gradient(ellipse 70% 55% at 50% 18%, rgba(212, 175, 106, 0.14), transparent 60%),
+      linear-gradient(180deg, rgba(10, 16, 28, 0.55) 0%, rgba(10, 16, 28, 0.78) 55%, var(--color-bg) 96%),
+      url("../assets/img/hero-saju.png");
+    background-size: auto, auto, cover;
+    background-position: center, center, center 22%;
+  }
+}
+
+.hero-scrim {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
   pointer-events: none;
-  background: linear-gradient(180deg, rgba(10, 16, 28, 0) 55%, var(--color-bg) 100%);
+  background:
+    linear-gradient(180deg, rgba(10, 16, 28, 0.45) 0%, rgba(10, 16, 28, 0.68) 55%, var(--color-bg) 100%),
+    linear-gradient(90deg, rgba(10, 16, 28, 0.45) 0%, rgba(10, 16, 28, 0.02) 25%, rgba(10, 16, 28, 0.02) 75%, rgba(10, 16, 28, 0.45) 100%);
 }
 
 .hero-content {
   position: relative;
+  z-index: 3;
   max-width: 720px;
   margin: 0 auto;
-  padding: 44px 24px 0;
 }
 .hero-v2 h1 {
   font-family: var(--font-display-kr);
@@ -740,7 +741,7 @@ table.info-table th { background: var(--color-bg-alt); color: var(--color-primar
 .hero-orbit {
   position: absolute;
   inset: 0;
-  z-index: 1;
+  z-index: 2;
   pointer-events: none;
   display: none;
 }
