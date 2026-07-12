@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>궁합 계산기 - 커플 사주 궁합 지수 무료로 보기 | 내사주풀이</title>
+<meta name="description" content="나와 상대방의 생년월일시를 입력하면 일간 관계와 오행 보완 관계를 바탕으로 궁합 지수(0~100점)와 상세 해석을 바로 계산해주는 무료 사주 궁합 계산기입니다.">
+<link rel="canonical" href="https://sajulife.netlify.app/gunghap.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="궁합 계산기 - 커플 사주 궁합 지수 무료로 보기">
+<meta property="og:description" content="두 사람의 생년월일시로 궁합 지수와 일간 관계, 오행 보완 궁합을 바로 확인해보세요.">
+<meta property="og:url" content="https://sajulife.netlify.app/gunghap.html">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%E2%98%AF%EF%B8%8F%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/style.css">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6601843622376734"
+     crossorigin="anonymous"></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a href="index.html" class="logo"><span class="emoji">☯️</span> 내사주풀이</a>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="index.html">무료 체험</a></li>
+        <li><a href="services.html">서비스 소개</a></li>
+        <li><a href="gunghap.html">궁합</a></li>
+        <li><a href="tarot.html">타로</a></li>
+        <li><a href="posts.html">사주 상식</a></li>
+        <li><a href="contact.html">문의하기</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <h1>나와 상대방, 궁합이 궁금하다면</h1>
+    <p>두 사람의 생년월일시를 입력하면 일간(日干) 관계와 오행 보완 관계를 바탕으로 궁합 지수(0~100점)와 상세 해석을 바로 계산해드립니다. 궁합의 기본 원리가 궁금하다면 <a href="posts/gunghap.html">궁합 보는 법</a>도 함께 읽어보세요.</p>
+  </section>
+
+  <div class="calc-card">
+    <form id="gunghap-form">
+      <div class="person-forms">
+        <div class="person-form-box">
+          <h3>👤 나</h3>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="a-year">태어난 해</label>
+              <input type="number" id="a-year" placeholder="예: 1995" min="1900" max="2100" required>
+            </div>
+            <div class="form-group">
+              <label for="a-month">월</label>
+              <input type="number" id="a-month" placeholder="8" min="1" max="12" required>
+            </div>
+            <div class="form-group">
+              <label for="a-day">일</label>
+              <input type="number" id="a-day" placeholder="23" min="1" max="31" required>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="a-hour">태어난 시</label>
+              <select id="a-hour"><option value="">선택</option></select>
+            </div>
+            <div class="form-group">
+              <label for="a-minute">분</label>
+              <select id="a-minute"><option value="0">00분</option></select>
+            </div>
+          </div>
+          <label class="unknown-hour-check">
+            <input type="checkbox" id="a-unknown-hour"> 시각을 몰라요
+          </label>
+        </div>
+
+        <div class="person-form-box">
+          <h3>💛 상대방</h3>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="b-year">태어난 해</label>
+              <input type="number" id="b-year" placeholder="예: 1996" min="1900" max="2100" required>
+            </div>
+            <div class="form-group">
+              <label for="b-month">월</label>
+              <input type="number" id="b-month" placeholder="3" min="1" max="12" required>
+            </div>
+            <div class="form-group">
+              <label for="b-day">일</label>
+              <input type="number" id="b-day" placeholder="12" min="1" max="31" required>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="b-hour">태어난 시</label>
+              <select id="b-hour"><option value="">선택</option></select>
+            </div>
+            <div class="form-group">
+              <label for="b-minute">분</label>
+              <select id="b-minute"><option value="0">00분</option></select>
+            </div>
+          </div>
+          <label class="unknown-hour-check">
+            <input type="checkbox" id="b-unknown-hour"> 시각을 몰라요
+          </label>
+        </div>
+      </div>
+
+      <button type="submit" class="btn-primary" style="margin-top:18px;">궁합 보기</button>
+    </form>
+
+    <div id="gunghap-result" class="result-area">
+      <p class="result-placeholder">두 사람의 생년월일(양력)을 입력하고 버튼을 눌러주세요.</p>
+    </div>
+  </div>
+
+  <section class="section">
+    <h2>궁합, 이렇게 계산해요</h2>
+    <p>궁합의 출발점은 두 사람의 <strong>일간(日干)</strong>, 즉 각자를 대표하는 글자끼리의 오행 관계입니다. 서로 생(生)해주는 관계인지, 극(剋)하는 관계인지, 오행이 같은 비화(比和) 관계인지에 따라 관계의 성격을 해석하고, 여기에 각자의 사주에서 부족한 오행을 서로 채워주는지까지 함께 살펴봅니다. 자세한 원리는 <a href="posts/gunghap.html">궁합 보는 법</a>과 <a href="posts/ohaeng.html">오행 상생상극 원리</a>에서 확인할 수 있습니다.</p>
+
+    <h3>궁합 지수는 어떻게 계산되나요?</h3>
+    <p>궁합 지수(0~100점)는 아래 세 가지 요소를 더해서 산출합니다.</p>
+    <ul>
+      <li><strong>일간 오행 관계 (최대 40점)</strong> - 상생 관계 40점, 비화 관계 25점, 상극 관계 20점</li>
+      <li><strong>오행 보완 관계 (최대 30점)</strong> - 서로 부족한 오행을 채워주는 조합이 있을 때마다 15점씩 가산</li>
+      <li><strong>음양 조화 (최대 20점)</strong> - 두 사람의 일간 음양이 다르면 20점, 같으면 10점</li>
+    </ul>
+    <div class="callout">
+      <strong>참고</strong> · 궁합 지수는 결혼이나 관계의 성공·실패를 예측하는 수치가 아닙니다. 전통 명리 이론에 따라 오행 관계를 점수로 환산한 재미용 참고 지표이며, 점수가 낮다고 해서 나쁜 관계인 것은 아닙니다. 궁합 결과는 두 사람의 성향 차이를 이해하는 참고 자료일 뿐, 서로 다른 기질을 이해하고 맞춰가는 노력이 궁합 점수보다 훨씬 중요합니다.
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div>
+      <div class="logo"><span class="emoji">☯️</span> 내사주풀이</div>
+      <p>생년월일시로 보는 무료 사주팔자 계산기</p>
+    </div>
+    <div class="footer-links">
+      <a href="index.html">사주 계산기</a>
+      <a href="posts.html">사주 상식</a>
+      <a href="about.html">사이트 소개</a>
+      <a href="contact.html">문의</a>
+      <a href="privacy.html">개인정보처리방침</a>
+    </div>
+    <div class="copyright">본 사이트의 사주풀이 콘텐츠는 전통 명리학 이론을 바탕으로 한 참고용 정보이며, 재미와 자기 이해를 위한 용도로 제공됩니다. &copy; 2026 내사주풀이</div>
+  </div>
+</footer>
+
+<script src="js/saju-calc.js"></script>
+<script src="js/gunghap.js"></script>
+</body>
+</html>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://sajulife.netlify.app/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://sajulife.netlify.app/services.html</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://sajulife.netlify.app/gunghap.html</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://sajulife.netlify.app/tarot.html</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://sajulife.netlify.app/posts.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://sajulife.netlify.app/about.html</loc><changefreq>monthly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://sajulife.netlify.app/privacy.html</loc><changefreq>yearly</changefreq><priority>0.2</priority></url>
+  <url><loc>https://sajulife.netlify.app/contact.html</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://sajulife.netlify.app/posts/what-is-saju.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://sajulife.netlify.app/posts/cheongan.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://sajulife.netlify.app/posts/jiji.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://sajulife.netlify.app/posts/ohaeng.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://sajulife.netlify.app/posts/sipsin.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://sajulife.netlify.app/posts/iljoo-seonggyeok.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://sajulife.netlify.app/posts/daeun-sewoon.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://sajulife.netlify.app/posts/yongsin.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://sajulife.netlify.app/posts/gunghap.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://sajulife.netlify.app/posts/jikeop-jaemul.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://sajulife.netlify.app/posts/sinsal.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://sajulife.netlify.app/posts/terms.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://sajulife.netlify.app/posts/2026-byeongo-unse.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://sajulife.netlify.app/posts/isaun.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://sajulife.netlify.app/posts/gyeolhonun.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://sajulife.netlify.app/posts/jakmyeong.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://sajulife.netlify.app/posts/tti-seonggyeok.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://sajulife.netlify.app/posts/ai-saju-sinroedo.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://sajulife.netlify.app/posts/muryo-saju-boneun-beop.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+</urlset>
